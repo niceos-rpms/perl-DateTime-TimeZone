@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-datetime-timezone:perl-datetime-timezone:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Class::Singleton) >= 1.6",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Module::Runtime) >= 0.016",
+      "perl(Params::ValidationCompiler) >= 0.31",
+      "perl(Test::Fatal) >= 0.017",
+      "perl(Test::Requires) >= 0.11"
+    ],
+    "Requires": [
+      "perl",
+      "perl(Class::Singleton) >= 1.6",
+      "perl(Module::Runtime) >= 0.016",
+      "perl(Params::ValidationCompiler) >= 0.31"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-DateTime-TimeZone@2.62-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d61ba7302b160d42320640ac76b4b49c7dbf775c00f9dea0317b275c0e164396",
+  "metadata_format": 2,
+  "package_dir": "perl-DateTime-TimeZone",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-DateTime-TimeZone.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "DateTime-TimeZone-2.62.tar.gz",
+        "gost12": "c0f13b15373118932f3f158c8eb4f033f763c99a74e0785a4034d51e1f5cf0d5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "DateTime-TimeZone-2.62.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz",
+        "sha256": "6214f9c9c8dfa2000bae912ef2b8ebc5b163a83a0b5b2a82705162dad63466fa",
+        "size": 968018,
+        "token": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz",
+        "wanted": "DateTime-TimeZone-2.62.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.62-1",
+    "gost12": "3756b760eb7fbce02213236e7da36c20522eb15506f8576c7a66a45f89c12186",
+    "license": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Fedora-Public-Domain",
+    "name_tag": "perl-DateTime-TimeZone",
+    "preprocessed_sha256": "b4bf93d4328285895a2a7150033c42e716907137fe208ad5b2c35013d7d54692",
+    "release": "1",
+    "sha256": "87c19b334f6815860342a1e968848224eba3c282ff57d8abba1320d2ee007761",
+    "summary": "Time zone objects and factory for Perl",
+    "url": "https://metacpan.org/pod/DateTime::TimeZone",
+    "version": "2.62"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

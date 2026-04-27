@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/DateTime::TimeZone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "perl-DateTime-TimeZone",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DateTime-TimeZone"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.62-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "87c19b334f6815860342a1e968848224eba3c282ff57d8abba1320d2ee007761"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d61ba7302b160d42320640ac76b4b49c7dbf775c00f9dea0317b275c0e164396"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DateTime-TimeZone@2.62-1",
+      "type": "library",
+      "version": "2.62-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6214f9c9c8dfa2000bae912ef2b8ebc5b163a83a0b5b2a82705162dad63466fa"
+        }
+      ],
+      "name": "DateTime-TimeZone-2.62.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "DateTime-TimeZone-2.62.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/DateTime::TimeZone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "perl-DateTime-TimeZone",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DateTime-TimeZone"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.62-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "87c19b334f6815860342a1e968848224eba3c282ff57d8abba1320d2ee007761"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d61ba7302b160d42320640ac76b4b49c7dbf775c00f9dea0317b275c0e164396"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DateTime-TimeZone@2.62-1",
+      "type": "library",
+      "version": "2.62-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "DateTime-TimeZone-2.62.tar.gz",
+      "gost12": "c0f13b15373118932f3f158c8eb4f033f763c99a74e0785a4034d51e1f5cf0d5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "DateTime-TimeZone-2.62.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz",
+      "sha256": "6214f9c9c8dfa2000bae912ef2b8ebc5b163a83a0b5b2a82705162dad63466fa",
+      "size": 968018,
+      "token": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz",
+      "wanted": "DateTime-TimeZone-2.62.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-DateTime-TimeZone",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.62-1",
+    "name": "perl-DateTime-TimeZone",
+    "release": "1",
+    "version": "2.62"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-DateTime-TimeZone.spec",
+    "gost12": "3756b760eb7fbce02213236e7da36c20522eb15506f8576c7a66a45f89c12186",
+    "preprocessed_sha256": "b4bf93d4328285895a2a7150033c42e716907137fe208ad5b2c35013d7d54692",
+    "sha256": "87c19b334f6815860342a1e968848224eba3c282ff57d8abba1320d2ee007761"
+  }
+}
